@@ -1,0 +1,12 @@
+path: C:/Users/msi/Desktop/TeknoTwin/datasets/vantisd_driver_ready
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: sigara_icme
+  1: telefonla_konusma
+  2: su_icme
+  3: esneme
+  4: arkaya_bakma
+  5: etrafa_bakinma
+  6: emniyet_kemeri_ihlali

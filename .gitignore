@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Datasets
+datasets/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.zip
+*.rar
+
+# YOLO training outputs
+runs/
+wandb/
+
+# Large images / labels if any
+*.jpg
+*.jpeg
+*.png
+*.txt.cache
+
+# System
+.DS_Store
+Thumbs.db
